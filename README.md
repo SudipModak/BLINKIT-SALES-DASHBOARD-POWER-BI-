@@ -55,12 +55,9 @@ Visualization techniques for better storytelling with data.
 
 
 ---
-
-
----
-
 📷 Dashboard Preview
 
+https://github.com/SudipModak/BLINKIT-SALES-DASHBOARD-POWER-BI-/blob/main/Snapshot%20of%20Blinkit%20Dashboard.png
 
 
-📷 Dashboard Preview
+
